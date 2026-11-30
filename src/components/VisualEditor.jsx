@@ -701,6 +701,17 @@ export default function VisualEditor({ onGuidesChange }) {
     } finally { setIsSaving(false); }
   };
 
+  const exportLayout = () => {
+    const blob = new Blob([JSON.stringify(draftRef.current, null, 2) + '\n'], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'portfolio-layout-export.json';
+    link.click();
+    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+    setSaveMessage('布局已导出，可用于同步到项目并发布');
+  };
+
   const resetSelected = () => {
     if (!selectedId) return;
       const next = { ...draftRef.current };
@@ -887,6 +898,7 @@ export default function VisualEditor({ onGuidesChange }) {
       <footer>
         <button type="button" onClick={restoreDeleted}>恢复已删除</button>
         <button type="button" onClick={discardChanges}>撤销未保存</button>
+        <button type="button" onClick={exportLayout}>导出布局</button>
         <button className="visualEditorSave" type="button" disabled={isSaving} onClick={saveLayout}>{isSaving ? '保存中…' : '保存修改'}</button>
       </footer>
       <p className="visualEditorStatus">{saveMessage || '按 Tab 或 Esc 关闭编辑器'}</p>

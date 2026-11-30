@@ -1,1 +1,336 @@
-{}
+{
+  "works-overview.p.1": {
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "fontSize": 10,
+    "text": "SELECTED IP PROJECTS / 02",
+    "hidden": true
+  },
+  "works-overview.portfolioEditorSelected.1": {
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "fontSize": 10,
+    "text": "SELECTED IP PROJECTS / 02",
+    "hidden": true
+  },
+  "works-overview.ipShowcaseFootnote.1": {
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "fontSize": 16,
+    "text": "",
+    "hidden": true
+  },
+  "works-overview.h1.1": {
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "fontSize": 48,
+    "text": "IP创意设计"
+  },
+  "works-overview.span.1": {
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "fontSize": 11,
+    "text": "IP CREATIVE DESIGN"
+  },
+  "about-process.h2.1": {
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "fontSize": 52,
+    "text": "品牌视觉"
+  },
+  "about-process.p.1": {
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "fontSize": 19,
+    "boxWidth": 660,
+    "boxHeight": 54,
+    "fontFamily": "Source Han Sans CN",
+    "fontWeight": "",
+    "text": "Brand Identity",
+    "hidden": true
+  },
+  "contact.auto.footer.contactRevealContent.1/div.contactBottomRow.2/span.portfolioEditorSelected.2": {
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "fontSize": 11,
+    "text": "Visual / AI / Brand Design",
+    "hidden": true
+  },
+  "contact.portfolioEditorSelected.1": {
+    "text": "邱文昊"
+  },
+  "contact.auto.footer.contactRevealContent.1/div.contactBottomRow.2/span.span.2": {
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "fontSize": 11,
+    "text": "Visual / AI / Brand Design",
+    "hidden": true
+  },
+  "about-vision.resumeOverlayFooter.1": {
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "fontSize": 9,
+    "text": "视觉传达设计 · 重庆交通大学",
+    "hidden": true
+  },
+  "contact.contactWordmark.1": {
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "fontSize": 199.08,
+    "text": "Qiu Wenhao",
+    "hidden": true
+  },
+  "works-overview.ipProjectName.2": {
+    "text": "邮宝"
+  },
+  "works-overview.auto.div.ipShowcase.2/div.ipShowcaseContent.1/div.ipProjectCard.1/div.ipProjectCardMeta.1/span.portfolioEditorSelected.1": {
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "fontSize": 9,
+    "text": "PROJECT 01",
+    "hidden": true
+  },
+  "works-overview.auto.div.ipShowcase.2/div.ipShowcaseContent.1/div.ipProjectCard.1/div.ipProjectCardMeta.1/span.portfolioEditorSelected.2": {
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "fontSize": 9,
+    "text": "CHINA POST IP DESIGN",
+    "hidden": true
+  },
+  "works-overview.auto.div.ipShowcase.2/div.ipShowcaseContent.1/div.ipProjectCard.1/div.ipProjectCardMeta.1": {
+    "width": 100,
+    "height": 220,
+    "x": 0,
+    "y": -6.000000000000001
+  },
+  "works-overview.auto.div.ipShowcase.2/div.ipShowcaseContent.1/div.ipProjectCard.1/div.ipProjectCardMeta.1/span.span.1": {
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "fontSize": 9,
+    "text": "PROJECT 01",
+    "hidden": true
+  },
+  "works-overview.auto.div.ipShowcase.2/div.ipShowcaseContent.1/div.ipProjectCard.1/div.ipProjectCardMeta.1/span.span.2": {
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "fontSize": 9,
+    "text": "CHINA POST IP DESIGN",
+    "hidden": true
+  },
+  "home.portfolioEditorSelected.1": {
+    "fontFamily": "Arial, 'Source Han Sans CN', sans-serif",
+    "fontWeight": "",
+    "fontSize": 227.5
+  },
+  "home.h1.1": {
+    "fontFamily": "Arial, 'Source Han Sans CN', sans-serif"
+  },
+  "about-process.portfolioEditorSelected.1": {
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "fontSize": 52,
+    "boxWidth": 660,
+    "boxHeight": 54,
+    "fontFamily": "Arial, 'Source Han Sans CN', sans-serif",
+    "fontWeight": "",
+    "text": "品牌视觉",
+    "hidden": true
+  },
+  "works-overview.ipSectionSubtitle.1": {
+    "fontFamily": "Arial, 'Source Han Sans CN', sans-serif",
+    "x": 0,
+    "y": 284,
+    "fontSize": 24
+  },
+  "works-brand.p.1": {
+    "fontFamily": "Arial, 'Source Han Sans CN', sans-serif"
+  },
+  "works-ai.portfolioEditorSelected.1": {
+    "fontFamily": "Arial, 'Source Han Sans CN', sans-serif"
+  },
+  "works-visual.p.1": {
+    "fontFamily": "Arial, 'Source Han Sans CN', sans-serif"
+  },
+  "global.appearance": {
+    "backgroundColor": "#ffffff",
+    "showGuides": false,
+    "backgroundMediaVersion": 2,
+    "backgroundStyle": "video"
+  },
+  "about-vision.key.resume-summary-right": {
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "fontSize": 23,
+    "fontFamily": "Source Han Sans CN",
+    "fontWeight": "",
+    "text": "拥有品牌视觉、UI及IP设计能力，\n熟悉AIGC创作\n与Agent开发，\n注重创意落地\n和用户体验。",
+    "hidden": true
+  },
+  "about-vision.key.resume-summary-left": {
+    "text": "                             你好！              我叫邱文昊\n            热衷于探索视觉创意               与数字技术的融合\n      具备良好的沟通协作能力               也拥有自主学习与分析能力\n 擅长品牌视觉与IP形象的设计              熟悉UI界面及AI创作与开发\n         致力于将创意构想转化               为有价值的设计成果",
+    "x": 15,
+    "y": -23,
+    "fontWeight": "900",
+    "width": 100,
+    "height": 100,
+    "boxWidth": 1571,
+    "boxHeight": 462,
+    "fontSize": 46,
+    "fontFamily": "Arial, 'Source Han Sans CN', sans-serif"
+  },
+  "about-process.thirdPageFeatureCopy.1": {
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "fontSize": 16,
+    "boxWidth": 660,
+    "boxHeight": 124,
+    "fontFamily": "Source Han Sans CN",
+    "fontWeight": "",
+    "text": "",
+    "hidden": true
+  },
+  "about-process.key.brand-display-top": {
+    "fontSize": 120,
+    "fontWeight": "500",
+    "x": -141,
+    "y": 48
+  },
+  "about-process.key.brand-display-bottom": {
+    "fontSize": 120,
+    "fontWeight": "400",
+    "x": -80,
+    "y": -56
+  },
+  "about-process.key.brand-ribbon-text": {
+    "fontWeight": "700",
+    "fontSize": 30,
+    "text": "品牌视觉",
+    "x": 0,
+    "y": -6,
+    "textColor": "#000000"
+  },
+  "works-overview.ipSectionTitle.1": {
+    "x": -1,
+    "y": 286,
+    "width": 100,
+    "height": 100,
+    "boxWidth": 1912,
+    "boxHeight": 87.89358546533185,
+    "fontSize": 79.5
+  },
+  "about-process.key.brand-ribbon-english": {
+    "fontSize": 28,
+    "fontFamily": "Arial, 'Source Han Sans CN', sans-serif",
+    "fontWeight": "700",
+    "y": 7,
+    "textColor": "#808080"
+  },
+  "works-overview.key.ip-design-loop-title": {
+    "textColor": "#000000"
+  },
+  "works-overview.key.ip-design-loop-subtitle": {
+    "textColor": "#808080"
+  },
+  "works-overview.key.ip-scroll-rhino-name": {
+    "textColor": "#FFFFFF",
+    "x": 1535,
+    "y": -43,
+    "fontSize": 48
+  },
+  "works-overview.key.ip-scroll-post-name": {
+    "x": 1636,
+    "y": -36,
+    "fontSize": 48
+  },
+  "works-visual.key.seventh-character-image": {
+    "width": 121.5,
+    "height": 120.6,
+    "x": 98,
+    "y": 71
+  },
+  "works-ai.h2.1": {
+    "x": 68,
+    "y": 0
+  },
+  "works-ai.p.1": {
+    "x": 73,
+    "y": -2
+  },
+  "works-visual.aiProductCarousel.1": {
+    "x": -18,
+    "y": 56,
+    "width": 90,
+    "height": 90
+  },
+  "works-visual.thirdPageFeature.1": {
+    "width": 101,
+    "height": 101,
+    "x": 6,
+    "y": -1
+  },
+  "works-visual.key.seventh-loop-top": {
+    "textColor": "#808080",
+    "y": -64
+  },
+  "works-visual.key.seventh-loop-bottom": {
+    "y": -11,
+    "textColor": "#808080"
+  },
+  "contact.h2.1": {
+    "x": -3,
+    "y": 16,
+    "text": "多元设计，智创未来。",
+    "fontWeight": "700",
+    "fontSize": 26
+  },
+  "contact.p.1": {
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "fontSize": 12,
+    "boxWidth": 233,
+    "boxHeight": 18,
+    "fontFamily": "Source Han Sans CN",
+    "fontWeight": "",
+    "textColor": "",
+    "text": "邱文昊 · 视觉传达设计",
+    "hidden": true
+  }
+}
