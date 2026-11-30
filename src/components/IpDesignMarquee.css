@@ -1,0 +1,25 @@
+#works-overview .ipDesignBand {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 100%;
+  min-height: 220px;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.ipDesignRail { display: flex; width: max-content; animation: ip-design-travel var(--ip-design-duration, 60s) linear infinite; animation-play-state: var(--ip-design-play-state, running); will-change: transform; }
+.ipDesignStrip { display: flex; flex: 0 0 auto; width: max-content; }
+.ipDesignPair { display: flex; flex: 0 0 auto; flex-direction: column; align-items: center; justify-content: center; width: max-content; min-width: max(260px, 26vw); min-height: 220px; padding: 12px 24px; box-sizing: border-box; gap: 14px; }
+#works-overview .ipDesignTitle { margin: 0; color: #184AB3; font-size: clamp(64px, 7.5vw, 144px); font-weight: 900; line-height: 1.15; white-space: nowrap; text-align: center; }
+#works-overview .ipDesignSubtitle { margin: 0; color: #9DC7F6; font-size: clamp(20px, 2vw, 36px); font-weight: 500; line-height: 1.3; white-space: nowrap; text-align: center; }
+.ipDesignPair[data-editor-ignore] .ipDesignTitle { font-size: var(--ip-design-title-size) !important; font-family: var(--ip-design-title-font); font-weight: var(--ip-design-title-weight) !important; }
+.ipDesignPair[data-editor-ignore] .ipDesignSubtitle { font-size: var(--ip-design-subtitle-size) !important; font-family: var(--ip-design-subtitle-font); font-weight: var(--ip-design-subtitle-weight) !important; }
+@keyframes ip-design-travel { to { transform: translate3d(-50%, 0, 0); } }
+.portfolioEditorMode .ipDesignRail { animation-play-state: paused; }
+.portfolioEditorMode .ipDesignPair > :is(h2,p) { pointer-events: auto; cursor: text; }
+/* This specific continuous playback is explicitly requested by the user. */
+
+.ipDesignPair[data-editor-ignore] .ipDesignTitle { color: var(--ip-design-title-color, #184AB3) !important; }
+.ipDesignPair[data-editor-ignore] .ipDesignSubtitle { color: var(--ip-design-subtitle-color, #9DC7F6) !important; }

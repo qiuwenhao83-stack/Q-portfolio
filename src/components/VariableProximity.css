@@ -1,0 +1,9 @@
+.variable-proximity { font-family: inherit; }
+@font-face {
+  font-family: 'Brand Proximity';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('../assets/BrandProximity-Variable.woff2?inline') format('woff2');
+}
+

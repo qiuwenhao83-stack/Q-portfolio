@@ -1,0 +1,10 @@
+.seventhLoopLine { position: absolute; left: 0; width: 100%; z-index: 0; display: flex; align-items: center; overflow: hidden; pointer-events: none; }
+.seventhLoopLine--top { top: 8%; height: 32%; color: #184AB3; font-size: clamp(72px, 9vw, 180px); font-weight: 900; }
+.seventhLoopLine--bottom { top: 72%; height: 28%; color: #9DC7F6; font-size: clamp(40px, 6vw, 112px); font-weight: 700; }
+.seventhLoopTrack { display: flex; flex: 0 0 auto; width: max-content; animation: seventh-loop-travel var(--loop-duration, 60s) linear infinite; animation-play-state: var(--loop-play-state, running); will-change: transform; }
+.seventhLoopGroup { display: flex; flex: 0 0 auto; width: max-content; align-items: center; gap: 64px; padding-right: 64px; }
+.seventhLoopText { flex: 0 0 auto; margin: 0; font: inherit; line-height: 1.15; white-space: nowrap; }
+.seventhLoopSource { display: block; flex: 0 0 100%; min-width: 0; width: 100%; margin: 0; font: inherit; line-height: 1.15; }
+@keyframes seventh-loop-travel { to { transform: translate3d(-50%, 0, 0); } }
+.portfolioEditorMode .seventhLoopTrack { animation-play-state: paused; }
+.portfolioEditorMode .seventhLoopLine, .portfolioEditorMode .seventhLoopSource, .portfolioEditorMode .seventhLoopText { pointer-events: auto; }

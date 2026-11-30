@@ -1,0 +1,22 @@
+#works-ai .sixthPageVideos { width: min(42vw, 760px); }
+.sixthPageVideos .thirdPageFeatureCopy { text-align: center; }
+#works-ai .sixthPageVideos .thirdPageFeatureCopy h2 { font-size: clamp(48px, 6vw, 110px); height: clamp(110px, 18vh, 180px); margin: 0; }
+#works-ai .sixthPageVideos .thirdPageFeatureCopy p { font-size: clamp(22px, 2.1vw, 38px); height: clamp(52px, 8vh, 80px); margin: 0; }
+.sixthWarpVisual { display: block; width: 100%; height: 100%; }
+.sixthWarpVisual .warp-text { min-height: 0; height: 100%; }
+.sixthVideoGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 3vw, 72px); margin-top: 36px; }
+.sixthDirectVideo { position: relative; aspect-ratio: 16 / 9; min-width: 0; background: #111; border-radius: 12px; overflow: hidden; }
+.sixthDirectVideo video { display: block; width: 100%; height: 100%; object-fit: contain; }
+.portfolioScrollSection.portfolioScrollSection--video-showcase { height: calc(var(--sixth-video-screens, 4) * var(--screen-height)); }
+.sixthPageVideos { opacity: var(--sixth-cinema-chrome, 1); }
+.portfolioScrollSequence[data-sixth-cinema] .portfolioScrollMedia { opacity: var(--sixth-cinema-chrome, 1); }
+.sixthVideoOverlay { position: fixed; inset: 0; z-index: 60; pointer-events: none; }
+.sixthVideoSurface { position: absolute; top: 0; left: 0; overflow: hidden; background: #111; transform-origin: top left; }
+.sixthVideoSurface > video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.sixthCinemaTitle { position: absolute; top: clamp(32px, 6vh, 72px); right: clamp(24px, 5vw, 90px); margin: 0; color: #fff; font-size: clamp(22px, 2.5vw, 40px); line-height: 1.15; text-align: right; text-shadow: 0 2px 16px #0008; opacity: 0; visibility: hidden; }
+.sixthVideoSurface[data-cinema-full] .sixthCinemaTitle { opacity: 1; visibility: visible; }
+.sixthVideoSurface[data-cinema-full] > video { pointer-events: auto; }
+.portfolioEditorMode .sixthVideoSurface, .portfolioEditorMode .sixthCinemaTitle { pointer-events: auto; }
+.portfolioEditorMode .sixthWarpVisual { pointer-events: none; }
+@media (max-width: 900px) { #works-ai .sixthPageVideos { width: min(62vw, 620px); } }
+@media (max-width: 600px) { #works-ai .sixthPageVideos { width: calc(100% - 48px); } .sixthVideoGrid { gap: 16px; margin-top: 24px; } }
