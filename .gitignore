@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.tools/
+.portfolio-logs/
+media-backups/
+素材/
+.vscode/
+.env
+.env.*
+!.env.example
+*.log
+Thumbs.db
+.DS_Store
