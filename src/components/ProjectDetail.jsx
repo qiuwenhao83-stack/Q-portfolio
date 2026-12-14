@@ -8,6 +8,7 @@ import { projectIntroductions } from '../projectIntroductions.js';
 import './ProjectDetail.css';
 
 const CARD_SELECTOR = '[data-project-id], .imageAccordionItem, .ipProjectCard, .ipProjectChoice, .tilted-card, .depth-carousel__card, .carousel-slide';
+const detailImage = (src) => src.replace(/\.(?:jpe?g|png)$/i, '.webp');
 const GROUP_NAMES = {
   'about-process': '品牌视觉与平面设计',
   'works-overview': 'IP形象创意设计',
@@ -65,7 +66,7 @@ function ProjectVideo({ title, file, poster, sheetNumber, playerRef }) {
 
   return (
     <div className="projectDetailSheet projectVideoSheet" data-editor-key={`sheet-${sheetNumber}`}>
-      <img className="projectVideoPoster" data-editor-key="video-poster" src={poster.src}
+      <img className="projectVideoPoster" data-editor-key="video-poster" src={detailImage(poster.src)}
         alt={`${title}视频封面`} width={poster.width} height={poster.height} loading="lazy" draggable={false} />
       <button className="projectVideoPlay" data-editor-key="video-play" type="button" onClick={play}
         aria-label={`全屏播放${title}`}>
@@ -75,7 +76,7 @@ function ProjectVideo({ title, file, poster, sheetNumber, playerRef }) {
       <dialog ref={playerRef} className="projectVideoPlayer" aria-label={`${title}视频播放器`} onClose={stop}>
         <div ref={stageRef} className="projectVideoStage">
           <video ref={videoRef} data-editor-key="video" aria-label={title} src={`./media/portfolio/${file}`}
-            poster={poster.src} preload="none" controls controlsList="nofullscreen" playsInline />
+            poster={detailImage(poster.src)} preload="none" controls controlsList="nofullscreen" playsInline />
           <button className="projectVideoExit" data-editor-key="video-exit" type="button"
             onClick={() => playerRef.current.close()}>退出全屏</button>
         </div>
@@ -229,7 +230,7 @@ export default function ProjectDetail() {
             <Iridescence color="#200b46" brightness={1.5} resolution={0.8} />
           </div>
         </div>
-        <img className="projectDetailLogo" data-editor-key="logo" src="./media/q-logo.png" alt="Q 标志" />
+        <img className="projectDetailLogo" data-editor-key="logo" src="./media/q-logo.webp" alt="Q 标志" />
         <button ref={exitRef} className="projectDetailExit" data-editor-key="exit" type="button" onClick={close} aria-label="退出项目展示">
           <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" strokeWidth="1.5" /></svg>
           <span>退出</span>
@@ -253,7 +254,7 @@ export default function ProjectDetail() {
                 style={pdfPage ? undefined : { background: numberedColor(index) }}>
                 {pdfPage ? (
                   <img className="projectDetailArtwork" data-editor-key={`artwork-${index + 1}`}
-                    src={cover?.src ?? `./media/portfolio/page-${String(pdfPage).padStart(2, '0')}.jpg`}
+                    src={cover ? detailImage(cover.src) : `./media/portfolio/page-${String(pdfPage).padStart(2, '0')}.webp`}
                     alt={cover ? `${portfolioPages.video.title}项目封面` : `${project.name}，作品集第 ${pdfPage} 页`}
                     width={cover?.width ?? 1920} height={cover?.height ?? 1080}
                     loading="lazy" draggable={false} />
